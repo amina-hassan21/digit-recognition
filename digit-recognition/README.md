@@ -1,4 +1,4 @@
-# Handwritten Digit Recognition (MNIST) — Beginner Mini Project
+# Handwritten Digit Recognition (MNIST) 
 
 This is the project from the CodeWithHarry video, built with **scikit-learn**.
 You train a computer to look at a picture of a handwritten number (0–9) and
