@@ -1,6 +1,6 @@
 # Handwritten Digit Recognition (MNIST) 
 
-This is the project from the CodeWithHarry video, built with **scikit-learn**.
+This is the project built with **scikit-learn**.
 You train a computer to look at a picture of a handwritten number (0–9) and
 tell you which digit it is. On the standard MNIST test images this model gets
 about **96–97% correct**.
